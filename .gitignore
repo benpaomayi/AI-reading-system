@@ -1,0 +1,49 @@
+# Android SDK (14GB, 不要上传)
+android-sdk/
+
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.flutter_config/
+.packages
+build/
+*.lock
+
+# Android
+android/.gradle/
+android/.kotlin/
+android/.idea/
+android/build/
+android/app/build/
+android/local.properties
+
+# iOS
+ios/.symlinks/
+ios/Pods/
+ios/.generated/
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+ios/Flutter/flutter_assets/
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+
+# Generated files
+android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java
+ios/Runner/GeneratedPluginRegistrant.h
+ios/Runner/GeneratedPluginRegistrant.m
+
+# macOS
+.DS_Store
+
+# IDE
+.qwen/
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sensitive
+*.jks
+*.keystore
+.env

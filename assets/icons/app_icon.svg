@@ -1,0 +1,158 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#764ba2;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f093fb;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="horseGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFA500;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="bookGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#F5F5F5;stop-opacity:1" />
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- 背景圆角矩形 -->
+  <rect x="0" y="0" width="1024" height="1024" rx="220" fill="url(#bgGradient)"/>
+  
+  <!-- 装饰性光晕环 -->
+  <circle cx="512" cy="512" r="380" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="3"/>
+  <circle cx="512" cy="512" r="340" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="2"/>
+  
+  <!-- 书本图形（背景） -->
+  <g transform="translate(512, 580)" opacity="0.9">
+    <!-- 书本封面 -->
+    <path d="M -200 120 L -200 -80 Q -200 -120 -160 -120 L 160 -120 Q 200 -120 200 -80 L 200 120 Q 200 160 160 160 L -160 160 Q -200 160 -200 120 Z" 
+          fill="url(#bookGradient)" 
+          stroke="#E0E0E0" 
+          stroke-width="3"/>
+    <!-- 书页线条 -->
+    <path d="M -180 100 L -180 -70 Q -180 -100 -150 -100 L 150 -100 Q 180 -100 180 -70 L 180 100" 
+          fill="none" 
+          stroke="#D0D0D0" 
+          stroke-width="2"/>
+    <!-- 书脊 -->
+    <path d="M -170 -110 L -170 130 Q -170 150 -150 150 L 150 150 Q 170 150 170 130 L 170 -110" 
+          fill="none" 
+          stroke="#C0C0C0" 
+          stroke-width="2"/>
+  </g>
+  
+  <!-- 马的抽象图形（前景） -->
+  <g transform="translate(512, 420)" filter="url(#glow)">
+    <!-- 马头主体 -->
+    <ellipse cx="0" cy="-40" rx="90" ry="110" fill="url(#horseGradient)"/>
+    
+    <!-- 马脸轮廓线 -->
+    <path d="M -60 -120 Q -80 -80 -75 -30 Q -70 10 -50 30 Q 0 50 50 30 Q 70 10 75 -30 Q 80 -80 60 -120" 
+          fill="none" 
+          stroke="#FF8C00" 
+          stroke-width="4" 
+          opacity="0.6"/>
+    
+    <!-- 马鬃毛（飘逸效果） -->
+    <path d="M -70 -100 Q -100 -60 -110 -10 Q -105 20 -80 40" 
+          fill="none" 
+          stroke="#FFD700" 
+          stroke-width="8" 
+          stroke-linecap="round" 
+          opacity="0.9"/>
+    <path d="M -65 -90 Q -90 -55 -98 -10 Q -92 25 -70 45" 
+          fill="none" 
+          stroke="#FFA500" 
+          stroke-width="6" 
+          stroke-linecap="round" 
+          opacity="0.7"/>
+    <path d="M -60 -80 Q -80 -50 -85 -15 Q -80 25 -62 48" 
+          fill="none" 
+          stroke="#FF8C00" 
+          stroke-width="5" 
+          stroke-linecap="round" 
+          opacity="0.6"/>
+    
+    <!-- 马耳 -->
+    <path d="M -45 -130 L -60 -180 L -25 -155 Z" 
+          fill="url(#horseGradient)" 
+          stroke="#FF8C00" 
+          stroke-width="2"/>
+    <path d="M 45 -130 L 60 -180 L 25 -155 Z" 
+          fill="url(#horseGradient)" 
+          stroke="#FF8C00" 
+          stroke-width="2"/>
+    
+    <!-- 马眼（传神） -->
+    <ellipse cx="-35" cy="-55" rx="18" ry="22" fill="#2D3436"/>
+    <ellipse cx="35" cy="-55" rx="18" ry="22" fill="#2D3436"/>
+    <!-- 马眼高光 -->
+    <circle cx="-28" cy="-62" r="8" fill="white"/>
+    <circle cx="42" cy="-62" r="8" fill="white"/>
+    <!-- 眼角 -->
+    <path d="M -55 -65 Q -65 -55 -55 -45" fill="none" stroke="#FF8C00" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 55 -65 Q 65 -55 55 -45" fill="none" stroke="#FF8C00" stroke-width="3" stroke-linecap="round"/>
+    
+    <!-- 马鼻 -->
+    <ellipse cx="0" cy="10" rx="30" ry="20" fill="#FF8C00" opacity="0.5"/>
+    <path d="M -15 5 Q 0 20 15 5" fill="none" stroke="#FF6B00" stroke-width="3" stroke-linecap="round"/>
+    
+    <!-- 马嘴 -->
+    <path d="M -25 35 Q 0 50 25 35" fill="none" stroke="#FFA500" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  
+  <!-- 声波图标（表示语音朗读功能） -->
+  <g transform="translate(512, 720)" opacity="0.8">
+    <circle cx="0" cy="0" r="15" fill="#FFFFFF"/>
+    <path d="M -35 -20 Q -55 0 -35 20" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+    <path d="M -55 -35 Q -85 0 -55 35" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.7"/>
+    <path d="M 35 -20 Q 55 0 35 20" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+    <path d="M 55 -35 Q 85 0 55 35" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.7"/>
+  </g>
+  
+  <!-- 祥云装饰 -->
+  <g opacity="0.25">
+    <ellipse cx="200" cy="250" rx="60" ry="30" fill="white"/>
+    <ellipse cx="240" cy="240" rx="45" ry="22" fill="white"/>
+    <ellipse cx="170" cy="245" rx="40" ry="20" fill="white"/>
+    
+    <ellipse cx="800" cy="780" rx="55" ry="28" fill="white"/>
+    <ellipse cx="830" cy="770" rx="40" ry="20" fill="white"/>
+    <ellipse cx="770" cy="775" rx="35" ry="18" fill="white"/>
+  </g>
+  
+  <!-- "马"字印章 -->
+  <g transform="translate(780, 220)">
+    <rect x="-35" y="-35" width="70" height="70" rx="8" fill="#C41E3A" opacity="0.9"/>
+    <text x="0" y="12" 
+          font-family="Arial, sans-serif" 
+          font-size="42" 
+          font-weight="bold" 
+          fill="white" 
+          text-anchor="middle"
+          dominant-baseline="middle">
+      马
+    </text>
+  </g>
+  
+  <!-- 外边框光晕 -->
+  <rect x="10" y="10" width="1004" height="1004" rx="210" 
+        fill="none" 
+        stroke="rgba(255,255,255,0.25)" 
+        stroke-width="4"/>
+  
+  <!-- 角落装饰星光 -->
+  <g opacity="0.6">
+    <path d="M 150 150 L 155 140 L 160 150 L 170 155 L 160 160 L 155 170 L 150 160 L 140 155 Z" fill="white"/>
+    <path d="M 874 150 L 879 140 L 884 150 L 894 155 L 884 160 L 879 170 L 874 160 L 864 155 Z" fill="white"/>
+    <path d="M 150 874 L 155 864 L 160 874 L 170 879 L 160 884 L 155 894 L 150 884 L 140 879 Z" fill="white"/>
+    <path d="M 874 874 L 879 864 L 884 874 L 894 879 L 884 884 L 879 894 L 874 884 L 864 879 Z" fill="white"/>
+  </g>
+</svg>
